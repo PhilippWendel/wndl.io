@@ -1,0 +1,5 @@
+/* Let the highlight.js theme draw highlighted code blocks instead of SPCSS. */
+pre:has(> code.hljs) {
+  background: none;
+  padding: 0;
+}
